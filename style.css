@@ -1,0 +1,464 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: white;
+    overflow: hidden;
+}
+
+nav {
+    position: fixed;
+    display: flex;
+    background: white;
+    z-index: 20;
+}
+
+nav button {
+    flex: 1;
+    min-width: 0;
+    min-height: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+#로딩 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3vw;
+    background: white;
+}
+
+#로딩 img {
+    width: 18vw;
+    height: 24vh;
+    object-fit: contain;
+    opacity: 0;
+    transition: opacity 0.4s;
+}
+
+#세로 {
+    display: none;
+    position: relative;
+    width: 92%;
+    aspect-ratio: 524 / 2150;
+    overflow: hidden;
+}
+
+#세로 > img {
+    position: absolute;
+    height: auto;
+}
+
+#세로 nav {
+    top: 0;
+    right: 0;
+    width: 8%;
+    height: 100%;
+    flex-direction: column;
+    border-left: 1px solid #ddd;
+}
+
+#세로 nav img {
+    width: 66%;
+    max-height: 72%;
+    object-fit: contain;
+}
+
+#세로 nav button:nth-child(4) img {
+    width: 58%;
+    max-height: 56%;
+}
+
+#세로 > img:nth-child(1) {
+    left: 9%;
+    top: 0%;
+    width: 35%;
+}
+
+#세로 > img:nth-child(2) {
+    left: 45%;
+    top: 5%;
+    width: 19%;
+}
+
+#세로 > img:nth-child(3) {
+    left: 29%;
+    top: 9%;
+    width: 24%;
+}
+
+#세로 > img:nth-child(4) {
+    left: 12%;
+    top: 11%;
+    width: 15%;
+}
+
+#세로 > img:nth-child(5) {
+    left: 22%;
+    top: 15%;
+    width: 15%;
+}
+
+#세로 > img:nth-child(6) {
+    left: 32%;
+    top: 18%;
+    width: 17%;
+}
+
+#세로 > img:nth-child(7) {
+    left: 5%;
+    top: 19%;
+    width: 33%;
+}
+
+#세로 > img:nth-child(8) {
+    left: 39%;
+    top: 22%;
+    width: 12%;
+}
+
+#세로 > img:nth-child(9) {
+    left: 35%;
+    top: 25%;
+    width: 24%;
+}
+
+#세로 > img:nth-child(10) {
+    left: 61%;
+    top: 26%;
+    width: 26%;
+}
+
+#세로 > img:nth-child(11) {
+    left: 49%;
+    top: 31%;
+    width: 11%;
+}
+
+#세로 > img:nth-child(12) {
+    left: 53%;
+    top: 34%;
+    width: 18%;
+}
+
+#세로 > img:nth-child(13) {
+    left: 23%;
+    top: 36%;
+    width: 31%;
+}
+
+#세로 > img:nth-child(14) {
+    left: 11%;
+    top: 41%;
+    width: 13%;
+}
+
+#세로 > img:nth-child(15) {
+    left: 15%;
+    top: 44%;
+    width: 27%;
+}
+
+#세로 > img:nth-child(16) {
+    left: 35%;
+    top: 47%;
+    width: 16%;
+}
+
+#세로 > img:nth-child(17) {
+    left: 3%;
+    top: 50%;
+    width: 37%;
+}
+
+#세로 > img:nth-child(18) {
+    left: 42%;
+    top: 52%;
+    width: 28%;
+}
+
+#세로 > img:nth-child(19) {
+    left: 40%;
+    top: 59%;
+    width: 18%;
+}
+
+#세로 > img:nth-child(20) {
+    left: 6%;
+    top: 60%;
+    width: 35%;
+}
+
+#세로 > img:nth-child(21) {
+    left: 22%;
+    top: 69%;
+    width: 27%;
+}
+
+#세로 > img:nth-child(22) {
+    left: 39%;
+    top: 70%;
+    width: 33%;
+}
+
+#세로 > img:nth-child(23) {
+    left: 72%;
+    top: 75%;
+    width: 15%;
+}
+
+#세로 > img:nth-child(24) {
+    left: 63%;
+    top: 82%;
+    width: 24%;
+}
+
+#세로 > img:nth-child(25) {
+    left: 30%;
+    top: 85%;
+    width: 36%;
+}
+
+#가로 {
+    display: none;
+    overflow: clip;
+    position: relative;
+}
+
+#가로 > div {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 2048px;
+    height: 332px;
+    transform-origin: top left;
+}
+
+#가로 > div > img {
+    position: absolute;
+    height: auto;
+}
+
+#가로 nav {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 86px;
+    border-top: 1px solid #ddd;
+}
+
+#가로 nav img {
+    width: 60%;
+    max-width: 92px;
+    max-height: 58px;
+    object-fit: contain;
+}
+
+#가로 > div > img:nth-child(1) {
+    left: 56px;
+    top: 73px;
+    width: 152px;
+}
+
+#가로 > div > img:nth-child(2) {
+    left: 205px;
+    top: 68px;
+    width: 76px;
+}
+
+#가로 > div > img:nth-child(3) {
+    left: 215px;
+    top: 148px;
+    width: 109px;
+    transform: rotate(1deg);
+}
+
+#가로 > div > img:nth-child(4) {
+    left: 293px;
+    top: 99px;
+    width: 69px;
+    transform: rotate(48deg);
+}
+
+#가로 > div > img:nth-child(5) {
+    left: 342px;
+    top: 175px;
+    width: 63px;
+    transform: rotate(-18deg);
+}
+
+#가로 > div > img:nth-child(6) {
+    left: 358px;
+    top: 92px;
+    width: 93px;
+    transform: rotate(61deg);
+}
+
+#가로 > div > img:nth-child(7) {
+    left: 441px;
+    top: 88px;
+    width: 177px;
+    transform: rotate(38deg);
+}
+
+#가로 > div > img:nth-child(8) {
+    left: 598px;
+    top: 81px;
+    width: 61px;
+}
+
+#가로 > div > img:nth-child(9) {
+    left: 598px;
+    top: 134px;
+    width: 100px;
+}
+
+#가로 > div > img:nth-child(10) {
+    left: 683px;
+    top: 169px;
+    width: 80px;
+    transform: rotate(-38deg);
+}
+
+#가로 > div > img:nth-child(11) {
+    left: 667px;
+    top: 49px;
+    width: 106px;
+}
+
+#가로 > div > img:nth-child(12) {
+    left: 750px;
+    top: 142px;
+    width: 57px;
+    transform: rotate(2deg);
+}
+
+#가로 > div > img:nth-child(13) {
+    left: 812px;
+    top: 84px;
+    width: 145px;
+    transform: rotate(10deg);
+}
+
+#가로 > div > img:nth-child(14) {
+    left: 929px;
+    top: 207px;
+    width: 59px;
+    transform: rotate(3deg);
+}
+
+#가로 > div > img:nth-child(15) {
+    left: 952px;
+    top: 95px;
+    width: 110px;
+    transform: rotate(46deg);
+}
+
+#가로 > div > img:nth-child(16) {
+    left: 1000px;
+    top: 170px;
+    width: 98px;
+}
+
+#가로 > div > img:nth-child(17) {
+    left: 1052px;
+    top: 46px;
+    width: 186px;
+    transform: rotate(16deg);
+}
+
+#가로 > div > img:nth-child(18) {
+    left: 1183px;
+    top: 190px;
+    width: 64px;
+}
+
+#가로 > div > img:nth-child(19) {
+    left: 1220px;
+    top: 96px;
+    width: 130px;
+}
+
+#가로 > div > img:nth-child(20) {
+    left: 1347px;
+    top: 94px;
+    width: 145px;
+    transform: rotate(-57deg);
+}
+
+#가로 > div > img:nth-child(21) {
+    left: 1478px;
+    top: 53px;
+    width: 82px;
+}
+
+#가로 > div > img:nth-child(22) {
+    left: 1503px;
+    top: 63px;
+    width: 142px;
+    transform: rotate(19deg);
+}
+
+#가로 > div > img:nth-child(23) {
+    left: 1645px;
+    top: 49px;
+    width: 71px;
+}
+
+#가로 > div > img:nth-child(24) {
+    left: 1701px;
+    top: 106px;
+    width: 170px;
+}
+
+#가로 > div > img:nth-child(25) {
+    left: 1832px;
+    top: 70px;
+    width: 110px;
+}
+
+body.ready {
+    overflow-x: auto;
+}
+
+.ready #가로 {
+    display: block;
+}
+
+@media screen and (max-aspect-ratio: 1/1) {
+    body.ready {
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    .ready #가로 {
+        display: none;
+    }
+
+    .ready #세로 {
+        display: block;
+    }
+}
+
+@media screen and (max-width: 600px) and (max-aspect-ratio: 1/1) {
+    #세로 {
+        width: 86%;
+    }
+
+    #세로 nav {
+        width: 14%;
+    }
+}
